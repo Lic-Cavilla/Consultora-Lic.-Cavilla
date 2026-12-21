@@ -88,7 +88,8 @@ section h2{font-size:clamp(28px,4.4vw,42px);font-weight:700;margin-bottom:10px}
 .two h3{font-size:22px;margin-bottom:14px}
 .contact{background:var(--navy);color:#fff;border:0}
 .contact .lead{color:#d9e3ea}
-.contact a.l{display:block;font-size:20px;margin:6px 0}.cgrid{display:grid;gap:40px}@media (min-width:860px){.cgrid{grid-template-columns:1fr 1.25fr}}.cform label{display:block;font-size:15px;margin:0 0 14px}.cform input,.cform select,.cform textarea{display:block;width:100%;margin-top:5px;padding:11px 12px;border:0;border-radius:6px;font:inherit;background:#fff;color:#223949}.cform textarea{min-height:110px;resize:vertical}.cform .row{display:grid;gap:0 14px}@media (min-width:560px){.cform .row{grid-template-columns:1fr 1fr}}.cform button.btn{font:inherit;font-weight:500;cursor:pointer;margin:6px 10px 6px 0;color:#fff;background:transparent}.cform button.btn.p{background:var(--orange);color:#1a1000}.cform .msg{min-height:1.4em;margin:8px 0 0;font-size:15px;color:#ffd2b0}.cform .note{font-size:14px;color:#a9b8c2;margin:10px 0 0}
+.contact a.l{display:block;font-size:20px;margin:6px 0}.contact .mats{margin-top:24px;padding-left:16px;border-left:5px solid var(--orange);font-size:17px;line-height:1.6;color:#fff}.contact .mats strong{display:block;font-size:19px}.contact .mats span{display:block;color:#d9e3ea}
+.cgrid{display:grid;gap:40px}@media (min-width:860px){.cgrid{grid-template-columns:1fr 1.25fr}}.cform label{display:block;font-size:15px;margin:0 0 14px}.cform input,.cform select,.cform textarea{display:block;width:100%;margin-top:5px;padding:11px 12px;border:0;border-radius:6px;font:inherit;background:#fff;color:#223949}.cform textarea{min-height:110px;resize:vertical}.cform .row{display:grid;gap:0 14px}@media (min-width:560px){.cform .row{grid-template-columns:1fr 1fr}}.cform button.btn{font:inherit;font-weight:500;cursor:pointer;margin:6px 10px 6px 0;color:#fff;background:transparent}.cform button.btn.p{background:var(--orange);color:#1a1000}.cform .msg{min-height:1.4em;margin:8px 0 0;font-size:15px;color:#ffd2b0}.cform .note{font-size:14px;color:#a9b8c2;margin:10px 0 0}
 footer{background:var(--navy);color:#a9b8c2;font-size:14px;padding:0 0 26px}
 @media (max-width:700px){.bg{grid-template-columns:1fr 1fr}.bg img:nth-child(3){display:none}}
 @media (max-width:560px){.hero{grid-template-columns:6px 1fr;gap:18px;padding:40px 0 52px}section{padding:50px 0}}
@@ -209,7 +210,7 @@ footer{background:var(--navy);color:#a9b8c2;font-size:14px;padding:0 0 26px}
 <section id="trayectoria">
 <div class="wrap">
 <h2>Trayectoria y respaldo</h2>
-<p class="lead">Facundo E. Cavilla, Licenciado en Higiene y Seguridad Laboral. Experiencia en industria, sector marítimo, sector público y corporativo. Matrícula CPHS: LHS-013634 PBA. Matrícula COPIME: L002585.</p>
+<p class="lead">Facundo E. Cavilla, Licenciado en Higiene y Seguridad Laboral. Experiencia en industria, sector marítimo, sector público y corporativo.<br><strong>Matrícula CPHS: LHS-013634 PBA.</strong><br><strong>Matrícula COPIME: L002585.</strong></p>
 <details class="tray"><summary>Ver trayectoria completa</summary><ol class="tl">
 <li><time>2023 a 2025</time><h3>QHSE Manager, Zapor S.A. Servicios Marítimos</h3><p>Sistema integrado ISO 9001, 14001 y 45001, inspecciones y auditorías internas a bordo, análisis de riesgos y contratistas. Soporte a proyectos offshore y oil &amp; gas, con capacitaciones específicas y participación en auditorías de clientes OVMSA y OVIQ, superadas satisfactoriamente.</p></li>
 <li><time>2022 a 2023</time><h3>Responsable de HSE, Physical Security y Facility Management, AXA Partners</h3><p>Programas de seguridad y salud, políticas corporativas y gestión de proveedores y contratistas.</p></li>
@@ -258,6 +259,7 @@ footer{background:var(--navy);color:#a9b8c2;font-size:14px;padding:0 0 26px}
 <div>
 <a class="l" href="mailto:licfacundocavilla@gmail.com">licfacundocavilla@gmail.com</a>
 <a class="l" href="https://www.linkedin.com/in/facundocavilla">LinkedIn: facundocavilla</a>
+<div class="mats"><strong>Lic. Facundo E. Cavilla</strong><span>Matrícula CPHS: LHS-013634 PBA</span><span>Matrícula COPIME: L002585</span></div>
 </div>
 <div class="cform" id="formulario" role="group" aria-label="Pedir una propuesta">
 <label>Nombre *<input id="f-nombre" autocomplete="name"></label>
@@ -299,4 +301,5 @@ $('b-gmail').addEventListener('click',function(e){e.preventDefault();var d=armar
 </script>
 </body>
 </html>
+
 
